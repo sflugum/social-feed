@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Feed</title>
+    <!-- Bootstrap CSS -->
+    <link href="node_modules/bootstrap/dist/css/bootstrap.css" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+<div class="container my-5">
+    <h1 class="mb-4 text-center">social feed</h1>
+
+    <!-- New Post Form -->
+    <div class="card mb-4">
+        <div class="card-body">
+            <form id="postForm">
+                <div class="mb-3">
+                    <input type="text" class="form-control" id="userInput" placeholder="who are you?" required>
+                </div>
+                <div class="mb-3">
+                    <textarea class="form-control" id="contentInput" rows="3" placeholder="speak your truth" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" id="preachButton">preach</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Feed -->
+    <div id="feed"></div>
+</div>
+
+<!-- Edit Popup -->
+<div class="modal fade" id="editModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">say it different</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <input type="hidden" id="editPostId">
+        <div class="mb-3">
+          <textarea class="form-control" id="editContent" rows="3"></textarea>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" id="neverMindBtn" data-bs-dismiss="modal">never mind</button>
+        <button type="button" class="btn btn-primary" id="saveRethinkBtn">that's it, though</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Bootstrap JS & jQuery -->
+<script src="node_modules/jquery/dist/jquery.js"></script>
+<script src="node_modules/bootstrap/dist/js/bootstrap.js"></script>
+<script src="index.js"></script>
+</body>
+</html>
